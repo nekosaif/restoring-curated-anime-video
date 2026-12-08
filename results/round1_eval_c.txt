@@ -1,0 +1,13 @@
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/niqe_modelparameters.mat" to ~/.cache/torch/hub/pyiqa/niqe_modelparameters.mat
+
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/ckpt_koniq10k.pt" to ~/.cache/torch/hub/pyiqa/ckpt_koniq10k.pt
+
+Loading pretrained model MANIQA from ~/.cache/torch/hub/pyiqa/ckpt_koniq10k.pt
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/HyperIQA-resnet50-koniq10k-c96c41b1.pth" to ~/.cache/torch/hub/pyiqa/HyperIQA-resnet50-koniq10k-c96c41b1.pth
+
+Loading pretrained model HyperNet from ~/.cache/torch/hub/pyiqa/HyperIQA-resnet50-koniq10k-c96c41b1.pth
+50 clips, metrics on every 8th frame (cuda)
+
+                                  format       niqe↓   maniqa↑  clipiqa↑ hyperiqa↑  flicker↓   psnr_in
+input                                  -      4.7271    0.5231    0.7169    0.6804         -         -
+runs/realesrgan_anime6b/subset50   50/50      7.8168    0.6629    0.7126    0.7863    1.1645   32.3247

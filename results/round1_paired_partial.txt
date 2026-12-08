@@ -1,0 +1,18 @@
+results/round1_perclip.csv: paired per-clip comparisons, 95% bootstrap CI (1000 resamples, seed 0)
+model                               metric        reference    n     win   mean diff                95% CI
+runs/fbcnn/subset50                 flicker       base        50    1.00     -0.4346    [-0.5109, -0.3691]
+runs/fbcnn/subset50                 flicker_norm  base        50    0.00      0.1458      [0.1248, 0.1721]
+runs/fbcnn/subset50                 resid         base        50    1.00     -2.2495    [-2.4048, -2.1077]
+runs/fbcnn/subset50                 psnr_in       base        50    1.00      5.7008      [5.2136, 6.2684]
+runs/apisr_rrdb2x/subset50          flicker       base        50    0.00      1.0630      [0.8937, 1.2459]
+runs/apisr_rrdb2x/subset50          flicker_norm  base        50    0.16      0.0684      [0.0521, 0.0870]
+runs/apisr_rrdb2x/subset50          resid         base        50    0.00      2.4847      [2.2197, 2.7462]
+runs/apisr_rrdb2x/subset50          psnr_in       base        50    0.00     -8.0707    [-8.4094, -7.7231]
+runs/realesrgan_anime6b/subset50    flicker       base        50    0.00      0.2704      [0.2219, 0.3227]
+runs/realesrgan_anime6b/subset50    flicker_norm  base        50    0.04      0.0728      [0.0578, 0.0907]
+runs/realesrgan_anime6b/subset50    resid         base        50    0.44      0.0315     [-0.1029, 0.1639]
+runs/realesrgan_anime6b/subset50    psnr_in       base        50    0.02     -2.2641    [-2.5610, -1.9839]
+runs/apisr_rrdb4x/subset50          flicker       base        50    0.00      0.7027      [0.5927, 0.8297]
+runs/apisr_rrdb4x/subset50          flicker_norm  base        50    0.10      0.0701      [0.0533, 0.0895]
+runs/apisr_rrdb4x/subset50          resid         base        50    0.02      1.3777      [1.1937, 1.5649]
+runs/apisr_rrdb4x/subset50          psnr_in       base        50    0.00     -5.9117    [-6.1878, -5.6168]

@@ -1,0 +1,8 @@
+flicker calibration: 10 clips of data/subset50 (10299.mp4, 23744.mp4, 34056.mp4, 56117.mp4, 63427.mp4, 66395.mp4, 74837.mp4, 106747.mp4, 108445.mp4, 114490.mp4), every frame; mean over clips of the per-clip value, evaluate.py formulas
+case                  macro                        flicker  flicker_norm         resid       psnr_in
+identity              Identity                      0.0000            --        0.0000           inf
+constant +3           Offset                        0.0062        0.0021        2.9702       38.6363
+unsharp 0.5           UnsharpHalf                   0.6459        0.4090        1.6566       36.1080
+unsharp 1.5           UnsharpOnePointFive           1.7315        0.3973        4.5598       27.6128
+jitter +-3 (seed 0)   Jitter                        3.0385        1.0191        2.9818       38.6175
+temporal median 3     TemporalMedian                1.0475        2.0037        0.5229       35.9904

@@ -1,0 +1,4 @@
+50 clips, metrics on every 8th frame (cuda)
+
+                                          format       niqe↓   maniqa↑  clipiqa↑ hyperiqa↑  flicker↓ flicker_norm↓     resid   psnr_in
+runs/realesr_animevideov3_hft/subset50   50/50      4.9525    0.5780    0.7817    0.7338    0.8115        0.4373    1.8470   37.3671

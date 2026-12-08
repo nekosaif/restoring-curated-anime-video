@@ -1,0 +1,6 @@
+Loading pretrained model MANIQA from ~/.cache/torch/hub/pyiqa/ckpt_koniq10k.pt
+Loading pretrained model HyperNet from ~/.cache/torch/hub/pyiqa/HyperIQA-resnet50-koniq10k-c96c41b1.pth
+350 clips, metrics on every 12th frame (cuda)
+
+                         format       niqe↓   maniqa↑  clipiqa↑ hyperiqa↑  flicker↓ flicker_norm↓     resid   psnr_in
+runs/apisr_rrdb2x/train  350/350      6.0717    0.6498    0.7069    0.7718    2.0365        0.3367    6.1104   26.3471

@@ -1,0 +1,4 @@
+50 clips, metrics on every 8th frame (cuda)
+
+                                          format       niqe↓   maniqa↑  clipiqa↑ hyperiqa↑  flicker↓ flicker_norm↓     resid   psnr_in flicker_mr↓ flicker_mr_norm↓
+runs/apisr_rrdb2x_ft/subset50   50/50      4.9084    0.5380    0.7637    0.7036    0.5308        0.4420    1.1849   41.9338      0.5327           0.4287

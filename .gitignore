@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+runs/
+*.pth
+*.mp4
+finetune/pairs*/
+finetune/ckpt/
+submission/val/
+submission/val_output/
+.pytest_cache/

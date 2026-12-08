@@ -1,0 +1,68 @@
+50 clips, no IQA metrics (--metrics none)
+  runs/fbcnn/subset50/10299.mp4: fps 20115/841 != 24000/1001
+  runs/fbcnn/subset50/23744.mp4: fps 20443/859 != 24000/1001
+  runs/fbcnn/subset50/34056.mp4: fps 8567/359 != 24000/1001
+  runs/fbcnn/subset50/56117.mp4: fps 22293/935 != 24000/1001
+  runs/fbcnn/subset50/63427.mp4: fps 7926/331 != 24000/1001
+  runs/fbcnn/subset50/66395.mp4: fps 22747/953 != 24000/1001
+  runs/fbcnn/subset50/74837.mp4: fps 16243/542 != 30000/1001
+  runs/fbcnn/subset50/114490.mp4: fps 18749/782 != 24000/1001
+  runs/fbcnn/subset50/114892.mp4: fps 22082/921 != 24000/1001
+  runs/fbcnn/subset50/117965.mp4: fps 17524/731 != 24000/1001
+  runs/fbcnn/subset50/133076.mp4: fps 9015/376 != 24000/1001
+  runs/fbcnn/subset50/139289.mp4: fps 8873/370 != 24000/1001
+  runs/fbcnn/subset50/147046.mp4: fps 17048/711 != 24000/1001
+  runs/fbcnn/subset50/153242.mp4: fps 14303/606 != 24000/1001
+  runs/fbcnn/subset50/157540.mp4: fps 7984/333 != 24000/1001
+  runs/fbcnn/subset50/158521.mp4: fps 9278/387 != 24000/1001
+  runs/fbcnn/subset50/160122.mp4: fps 18869/787 != 24000/1001
+  runs/fbcnn/subset50/163397.mp4: fps 2038/85 != 24000/1001
+  runs/fbcnn/subset50/164163.mp4: fps 19037/794 != 24000/1001
+  runs/fbcnn/subset50/166505.mp4: fps 19156/799 != 24000/1001
+  runs/fbcnn/subset50/178154.mp4: fps 7936/331 != 24000/1001
+  runs/fbcnn/subset50/180577.mp4: fps 23137/965 != 24000/1001
+  runs/fbcnn/subset50/187058.mp4: fps 20263/842 != 24000/1001
+  runs/fbcnn/subset50/208198.mp4: fps 24000/1001 != 2997/125
+  runs/fbcnn/subset50/225342.mp4: fps 22125/922 != 24000/1001
+  runs/fbcnn/subset50/225358.mp4: fps 21760/907 != 24000/1001
+  runs/fbcnn/subset50/225376.mp4: fps 24/1 != 24000/1001
+  runs/fbcnn/subset50/225392.mp4: fps 8923/372 != 24000/1001
+  runs/fbcnn/subset50/246279.mp4: fps 16903/705 != 24000/1001
+  runs/realesr_animevideov3/subset50/10299.mp4: fps 20115/841 != 24000/1001
+  runs/realesr_animevideov3/subset50/23744.mp4: fps 20443/859 != 24000/1001
+  runs/realesr_animevideov3/subset50/34056.mp4: fps 8567/359 != 24000/1001
+  runs/realesr_animevideov3/subset50/56117.mp4: fps 22293/935 != 24000/1001
+  runs/realesr_animevideov3/subset50/63427.mp4: fps 7926/331 != 24000/1001
+  runs/realesr_animevideov3/subset50/66395.mp4: fps 22747/953 != 24000/1001
+  runs/realesr_animevideov3/subset50/74837.mp4: fps 16243/542 != 30000/1001
+  runs/realesr_animevideov3/subset50/114490.mp4: fps 18749/782 != 24000/1001
+  runs/realesr_animevideov3/subset50/114892.mp4: fps 22082/921 != 24000/1001
+  runs/realesr_animevideov3/subset50/117965.mp4: fps 17524/731 != 24000/1001
+  runs/realesr_animevideov3/subset50/133076.mp4: fps 9015/376 != 24000/1001
+  runs/realesr_animevideov3/subset50/139289.mp4: fps 8873/370 != 24000/1001
+  runs/realesr_animevideov3/subset50/147046.mp4: fps 17048/711 != 24000/1001
+  runs/realesr_animevideov3/subset50/153242.mp4: fps 14303/606 != 24000/1001
+  runs/realesr_animevideov3/subset50/157540.mp4: fps 7984/333 != 24000/1001
+  runs/realesr_animevideov3/subset50/158521.mp4: fps 9278/387 != 24000/1001
+  runs/realesr_animevideov3/subset50/160122.mp4: fps 18869/787 != 24000/1001
+  runs/realesr_animevideov3/subset50/163397.mp4: fps 2038/85 != 24000/1001
+  runs/realesr_animevideov3/subset50/164163.mp4: fps 19037/794 != 24000/1001
+  runs/realesr_animevideov3/subset50/166505.mp4: fps 19156/799 != 24000/1001
+  runs/realesr_animevideov3/subset50/178154.mp4: fps 7936/331 != 24000/1001
+  runs/realesr_animevideov3/subset50/180577.mp4: fps 23137/965 != 24000/1001
+  runs/realesr_animevideov3/subset50/187058.mp4: fps 20263/842 != 24000/1001
+  runs/realesr_animevideov3/subset50/208198.mp4: fps 24000/1001 != 2997/125
+  runs/realesr_animevideov3/subset50/225342.mp4: fps 22125/922 != 24000/1001
+  runs/realesr_animevideov3/subset50/225358.mp4: fps 21760/907 != 24000/1001
+  runs/realesr_animevideov3/subset50/225376.mp4: fps 24/1 != 24000/1001
+  runs/realesr_animevideov3/subset50/225392.mp4: fps 8923/372 != 24000/1001
+  runs/realesr_animevideov3/subset50/246279.mp4: fps 16903/705 != 24000/1001
+
+                                        format    flicker↓ flicker_norm↓     resid   psnr_in flicker_mr↓ flicker_mr_norm↓
+runs/fbcnn/subset50                      21/50      0.4595        0.4127    1.1042   40.2896      0.4606           0.4062
+runs/realesr_animevideov3/subset50       21/50      0.8942        0.2669    3.3537   34.5888      0.8973           0.3466
+runs/apisr_rrdb2x/subset50               50/50      1.9572        0.3353    5.8384   26.5181      1.9646           0.3318
+runs/realesr_animevideov3_ft/subset50    50/50      0.4141        0.4914    0.8222   44.6708      0.4158           0.4735
+runs/realesr_animevideov3_tft/subset50   50/50      0.3747        0.4857    0.7525   45.3197      0.3764           0.4705
+runs/realesr_animevideov3_hft/subset50   50/50      0.8115        0.4373    1.8470   37.3671      0.8139           0.4289
+runs/realesr_animevideov3_mf/subset50    50/50      0.3842        0.4837    0.7740   44.9913      0.3861           0.4683

@@ -1,0 +1,36 @@
+gate sweep: held-out subset50 rows (make_macros.py collect_eval; sources per model below)
+
+flicker gate (pass: flicker <= t)
+     t    n  pass
+  0.50    6  FBCNN, Fine-tuned, Temporal loss, Three-frame input, Low temporal weight, Mild degradation
+  0.75    7  FBCNN, Fine-tuned, Temporal loss, Three-frame input, APISR 2x fine-tuned, Low temporal weight, Mild degradation
+  1.00   14  FBCNN, Base, Fine-tuned, Temporal loss, Hard degradation, Three-frame input, APISR 2x fine-tuned, Low temporal weight, Mild degradation, Hard, perc. 0.5, Hard, perc. 1.0, Very hard degradation, Hard 0.5, 241 clips, Temporal second stage
+  1.50   15  FBCNN, Base, Anime6B, Fine-tuned, Temporal loss, Hard degradation, Three-frame input, APISR 2x fine-tuned, Low temporal weight, Mild degradation, Hard, perc. 0.5, Hard, perc. 1.0, Very hard degradation, Hard 0.5, 241 clips, Temporal second stage
+  2.00   17  FBCNN, Base, APISR RRDB 2x, Anime6B, APISR RRDB 4x, Fine-tuned, Temporal loss, Hard degradation, Three-frame input, APISR 2x fine-tuned, Low temporal weight, Mild degradation, Hard, perc. 0.5, Hard, perc. 1.0, Very hard degradation, Hard 0.5, 241 clips, Temporal second stage
+no flicker row: none
+
+metric gate (pass: at least k of 4 IQA metrics better than input)
+     k    n  pass
+   2/4   17  FBCNN, Base, APISR RRDB 2x, Anime6B, APISR RRDB 4x, Fine-tuned, Temporal loss, Hard degradation, Three-frame input, APISR 2x fine-tuned, Low temporal weight, Mild degradation, Hard, perc. 0.5, Hard, perc. 1.0, Very hard degradation, Hard 0.5, 241 clips, Temporal second stage
+   3/4   14  Base, APISR RRDB 4x, Fine-tuned, Temporal loss, Hard degradation, Three-frame input, APISR 2x fine-tuned, Low temporal weight, Mild degradation, Hard, perc. 0.5, Hard, perc. 1.0, Very hard degradation, Hard 0.5, 241 clips, Temporal second stage
+   4/4    0  none
+no IQA row: none
+
+per model: flicker, metrics better of 4, source
+  FBCNN                0.46   2  results/round1_eval_a.txt | results/round1_eval_a.txt
+  Base                 0.89   3  results/round1_eval_a.txt | results/round1_eval_a.txt
+  APISR RRDB 2x        1.96   2  results/round1_eval_b.txt | results/round1_eval_b.txt
+  Anime6B              1.16   2  results/round1_eval_c.txt | results/round1_eval_c.txt
+  APISR RRDB 4x        1.60   3  results/round1_eval_d.txt | results/round1_eval_d.txt
+  Fine-tuned           0.41   3  results/round1_eval_ft.txt | results/round1_eval_ft.txt
+  Temporal loss        0.37   3  results/round1_eval_realesr_animevideov3_tft.txt | results/round1_eval_realesr_animevideov3_tft.txt
+  Hard degradation     0.81   3  results/round1_eval_realesr_animevideov3_hft.txt | results/round1_eval_realesr_animevideov3_hft.txt
+  Three-frame input    0.38   3  results/round1_eval_realesr_animevideov3_mf.txt | results/round1_eval_realesr_animevideov3_mf.txt
+  APISR 2x fine-tuned   0.53   3  results/round1_eval_apisr_rrdb2x_ft.txt | results/round1_eval_apisr_rrdb2x_ft.txt
+  Low temporal weight   0.42   3  results/round1_eval_realesr_animevideov3_tft03.txt | results/round1_eval_realesr_animevideov3_tft03.txt
+  Mild degradation     0.20   3  results/round1_eval_realesr_animevideov3_mft.txt | results/round1_eval_realesr_animevideov3_mft.txt
+  Hard, perc. 0.5      0.89   3  results/round1_eval_realesr_animevideov3_hft_p05.txt | results/round1_eval_realesr_animevideov3_hft_p05.txt
+  Hard, perc. 1.0      0.90   3  results/round1_eval_realesr_animevideov3_hft_p10.txt | results/round1_eval_realesr_animevideov3_hft_p10.txt
+  Very hard degradation   0.95   3  results/round1_eval_realesr_animevideov3_vhft.txt | results/round1_eval_realesr_animevideov3_vhft.txt
+  Hard 0.5, 241 clips   0.90   3  results/round1_eval_realesr_animevideov3_hft_p05_300.txt | results/round1_eval_realesr_animevideov3_hft_p05_300.txt
+  Temporal second stage   0.90   3  results/round1_eval_realesr_animevideov3_hft_p05_300_t1.txt | results/round1_eval_realesr_animevideov3_hft_p05_300_t1.txt
